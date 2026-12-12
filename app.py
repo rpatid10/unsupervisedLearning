@@ -147,9 +147,9 @@ with tab_overview:
 
 # ---------- Projection for visual map ----------
 @st.cache_data(show_spinner="Preparing the 2D cluster map...")
-def make_projection(matrix, method, sample_ids):
+def make_projection(_matrix, method, sample_ids):
     row_ids = np.asarray(sample_ids, dtype=int).ravel()
-    mat = matrix[row_ids]
+    mat = _matrix[row_ids]
     
     if method.startswith("PCA"):
         # TruncatedSVD works for sparse TF-IDF and dense embeddings.
