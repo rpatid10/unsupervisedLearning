@@ -1,0 +1,41 @@
+title,abstract
+Graph Neural Networks for Molecular Property Prediction,We study graph neural networks that learn molecular representations from atom and bond structures to predict chemical properties.
+A Survey of Graph Neural Networks,"This survey reviews graph neural network architectures, message passing, graph representation learning and applications."
+Deep Learning for Medical Image Segmentation,We propose a convolutional neural network for segmenting organs and lesions in medical images.
+Transformer Models for Biomedical Image Analysis,Vision transformers are evaluated for classification and segmentation tasks in medical imaging.
+Self-Supervised Learning for Computer Vision,This work learns visual representations from unlabelled images using contrastive and masked prediction objectives.
+Contrastive Learning of Visual Representations,We investigate contrastive objectives that improve image representations without manual labels.
+Large Language Models for Text Summarization,We evaluate transformer language models for abstractive summarization of long documents.
+Abstractive Summarization with Pretrained Transformers,A pretrained sequence-to-sequence transformer generates concise summaries from news and scientific text.
+Retrieval Augmented Generation for Question Answering,We combine dense document retrieval with generative language models to answer questions using external evidence.
+Dense Passage Retrieval for Open Domain QA,A dual encoder maps questions and passages into a shared vector space for semantic retrieval.
+Federated Learning for Privacy Preserving Healthcare,Hospitals collaboratively train predictive models without sharing raw patient records.
+Privacy Preserving Machine Learning in Healthcare,"We review federated optimization, differential privacy and secure aggregation for clinical data."
+Anomaly Detection in Network Traffic,Unsupervised models identify unusual network flows and potential cyber attacks from traffic features.
+Clustering Network Intrusions with Density Based Methods,Density based clustering discovers irregular patterns and outliers in network intrusion data.
+Time Series Forecasting with Recurrent Neural Networks,We compare recurrent architectures for forecasting multivariate temporal observations.
+Transformer Architectures for Time Series Forecasting,Attention mechanisms model long-range dependencies in multivariate time series.
+Reinforcement Learning for Autonomous Driving,An agent learns driving policies through simulated interaction and reward optimization.
+Safe Reinforcement Learning in Robotics,We study constraints and risk-aware policy learning for robotic control.
+Explainable Artificial Intelligence for Credit Scoring,Feature attribution methods explain machine learning decisions in consumer credit risk models.
+Interpretable Machine Learning in Finance,This paper compares explanation techniques for transparent financial prediction systems.
+Energy Efficient Scheduling in Cloud Computing,We optimize virtual machine placement to reduce energy consumption in data centers.
+Resource Allocation for Green Cloud Data Centers,"A scheduling framework balances server utilization, latency and power usage."
+Recommender Systems using Collaborative Filtering,User-item interaction matrices are factorized to predict preferences and recommend products.
+Neural Collaborative Filtering for Recommendation,A neural model learns nonlinear user-item interactions for personalized ranking.
+Content Based Recommendation with Text Embeddings,Semantic representations of item descriptions are used to recommend related articles.
+Academic Paper Recommendation using Citation Networks,"A recommendation method combines paper content, authors and citation graph structure."
+Topic Modeling of Scientific Publications,Latent topic models reveal themes and research trends across scientific abstracts.
+Semantic Clustering of Research Articles,Sentence embeddings and clustering algorithms organize scientific papers by semantic similarity.
+Dimensionality Reduction for High Dimensional Data,Principal component analysis and manifold learning provide low dimensional representations.
+Visualizing Document Embeddings with t-SNE,A nonlinear projection reveals local neighborhoods in high dimensional document embeddings.
+Market Basket Analysis with Association Rules,Frequent itemsets and association rules identify products commonly purchased together.
+Apriori Algorithm for Retail Recommendation,The Apriori algorithm mines frequent itemsets and generates association rules from transactions.
+Sentiment Analysis of Product Reviews,Text classification models identify positive and negative opinions in customer reviews.
+Aspect Based Sentiment Analysis using BERT,A transformer extracts product aspects and predicts sentiment for each aspect.
+Object Detection for Autonomous Vehicles,"A deep neural detector localizes pedestrians, vehicles and road objects in camera images."
+Few Shot Learning for Image Classification,Meta-learning enables image classifiers to adapt to new classes with few labelled examples.
+Knowledge Graph Completion with Embeddings,Entity and relation embeddings predict missing links in knowledge graphs.
+Semantic Search over Scientific Literature,Dense vector search retrieves research documents based on conceptual relevance.
+Graph Clustering for Community Detection,Community detection algorithms partition networks into densely connected groups.
+Hierarchical Clustering of Text Documents,Agglomerative clustering builds a hierarchy of documents using vector distance.
