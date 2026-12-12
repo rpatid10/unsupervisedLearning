@@ -82,11 +82,11 @@ max_points = st.sidebar.slider("Points shown in map", 300, min(2000, len(df)), m
 
 # Stable cache key so changing controls recomputes clustering only when needed.
 @st.cache_data(show_spinner="Forming clusters...")
-def cluster_data(matrix, algo, k_value, eps_value, min_value):
+def cluster_data(_matrix, algo, k_value, eps_value, min_value):
     if algo == "K-Means":
-        labels = KMeans(n_clusters=k_value, random_state=42, n_init=10).fit_predict(matrix)
+        labels = KMeans(n_clusters=k_value, random_state=42, n_init=10).fit_predict(_matrix)
     elif algo == "Agglomerative":
-        dense = matrix.toarray() if hasattr(matrix, "toarray") else np.asarray(matrix)
+        dense = _matrix.toarray() if hasattr(_matrix, "toarray") else np.asarray(_matrix)
         # Cosine distance gives a useful comparison for text vectors.
         # Agglomerative clustering is quadratic in the number of papers.
         # Fit on a representative subset for responsiveness, then assign the
@@ -103,7 +103,7 @@ def cluster_data(matrix, algo, k_value, eps_value, min_value):
             sims = cosine_similarity(dense[fit_n:], centers)
             labels = np.concatenate([base_labels, sims.argmax(axis=1)])
     else:
-        dense = matrix.toarray() if hasattr(matrix, "toarray") else np.asarray(matrix)
+        dense = _matrix.toarray() if hasattr(_matrix, "toarray") else np.asarray(_matrix)
         labels = DBSCAN(eps=eps_value, min_samples=min_value, metric="cosine").fit_predict(dense)
     return labels
 
